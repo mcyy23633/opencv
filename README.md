@@ -2,6 +2,10 @@
 
 影像辨識（OpenCV）的學習筆記倉庫。
 
+## 摘要
+
+本倉庫目前沒有放程式碼，只有一個 GitHub Actions 的空白範例流程（`.github/workflows/blank.yml`）；OpenCV 的學習筆記在 ai-research 的 `notes/computer-vision/opencv/`。
+
 ## 內容
 
 ```text
